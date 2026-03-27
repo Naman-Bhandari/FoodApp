@@ -1,0 +1,118 @@
+.chat-container {
+  display: flex;
+  flex-direction: column;
+  height: 80vh;
+  min-width: 60vw;
+  max-width: 60vw;
+  margin: 20px auto;
+  background-color: #212529; /* Dark secondary from your card style */
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+.chat-window {
+  flex: 1;
+  overflow-y: auto;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.message-wrapper {
+  display: flex;
+  align-items: flex-end;
+  gap: 10px;
+  max-width: 80%;
+}
+
+.message-wrapper.user {
+  align-self: flex-end;
+  flex-direction: row-reverse;
+}
+
+.message-bubble {
+  padding: 12px 16px;
+  border-radius: 18px;
+  background-color: #2d3238; /* Slightly lighter dark */
+  color: #e0e0e0;
+  line-height: 1.4;
+  font-size: 0.95rem;
+}
+
+.user .message-bubble {
+  background-color: #007bff;
+  color: white;
+}
+
+.input-area {
+  padding: 15px;
+  background-color: #1a1d23; /* Darkest background */
+  display: flex;
+  gap: 10px;
+}
+
+.input-area input {
+  flex: 1;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #333;
+  background-color: #2d3238;
+  color: white;
+  outline: none;
+}
+
+.input-area button {
+  padding: 0 20px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.input-area button:hover {
+  background-color: #0056b3;
+}
+
+.loading {
+  color: #888;
+  font-size: 0.8rem;
+  margin-left: 45px;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background-color: #1a1d23; /* This is the darkest color from your image */
+  height: 100%;
+  font-family: 'Inter', sans-serif;
+}
+.App {
+  background-color: #1a1d23;
+  min-height: 100vh;
+  width: inherit;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Styling for the Markdown content inside the bubble */
+.message-bubble strong {
+  font-weight: bold;
+  color: #fff; /* Or #007bff if you want bold text to be blue */
+}
+
+.message-bubble ul, .message-bubble ol {
+  margin: 10px 0;
+  padding-left: 20px; /* This makes sure bullet points are visible */
+}
+
+.message-bubble li {
+  margin-bottom: 5px;
+}
+
+.message-bubble p {
+  margin-bottom: 10px; /* Adds space between paragraphs */
+}
